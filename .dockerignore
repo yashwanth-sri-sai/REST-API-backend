@@ -1,0 +1,14 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.git/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+.env
+Dockerfile
+docker-compose.yml
+test_db_connection.py
+tests/
